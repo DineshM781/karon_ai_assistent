@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+vosk
+sounddevice
+numpy
+langdetect
+psutil

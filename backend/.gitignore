@@ -1,0 +1,23 @@
+# Python
+venv/
+venv310/
+__pycache__/
+*.pyc
+
+# Models (VERY IMPORTANT)
+models/
+*.model
+*.onnx
+*.bin
+
+# Logs / temp
+*.log
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
